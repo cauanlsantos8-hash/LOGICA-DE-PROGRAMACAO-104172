@@ -9,6 +9,19 @@ body {
     font-family: serif;
     font-size: 18px;
     color: rgb(53, 12, 12);
+    background-image: url(https://www.fiftysounds.com/images/graphics/plain-background-4551.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.body-pagina-1 {
+    background-image: url(https://img.magnific.com/fotos-premium/fundo-de-papel-arrugado-fotografia-8k-hd_1033957-26999.jpg?semt=ais_hybrid&w=740&q=80);
+}
+
+.body-pagina-2 {
+    background-image: url(https://images.pexels.com/photos/11605085/pexels-photo-11605085.jpeg);
 }
 
 h1 {
@@ -16,4 +29,43 @@ h1 {
     font-size: 50px;
     text-align: center;
     margin-bottom: 35px;
+}
+
+p {
+    margin: 20px;
+    color: rgb(88, 0, 0);
+    
+}
+
+.Parágrafo-1 {
+    color: rgb(85, 31, 31);
+    text-align: center;
+}
+
+.Parágrafo-2 {
+    color: rgb(79, 21, 21);
+    text-align: center;
+}
+
+.Parágrafo-3 {
+    color: rgb(85, 24, 24);
+    text-align: center;
+}
+
+.Parágrafo-4 {
+    color: rgb(84, 8, 8);
+    text-align: justify;
+}
+
+a {
+    display: block;
+    color: rgb(91, 24, 24);
+    text-decoration: double;
+    margin: 18px;
+    text-align: center;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
 }

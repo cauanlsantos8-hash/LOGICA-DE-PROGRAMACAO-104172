@@ -32,4 +32,4 @@ with open(ARQUIVO_CSV, 'a', encoding='utf-8') as arquivo_fornecedor:
             f'{fornecedor.nome},{fornecedor.email},{fornecedor.telefone},{fornecedor.endereco}\n'
         )
 
-print('\nFornecedor salvo com sucesso!')
+print('\nFornecedor salvo com sucesso!!')
